@@ -1,0 +1,36 @@
+#!/bin/bash
+# Quick fix for Windows users without MySQL CLI installed
+# This creates a test connection
+
+cd c:\Users\thila\Desktop\bus attendence system\backend
+
+echo "📋 Step 1: Check if MySQL is installed"
+echo "================================"
+echo "Are you using:"
+echo "  1) XAMPP"
+echo "  2) WAMP"  
+echo "  3) Standalone MySQL"
+echo "  4) Don't know"
+echo ""
+echo "Your answer will help us find MySQL..."
+echo ""
+
+echo "📋 Step 2: Update .env file"
+echo "================================"
+echo "Edit: backend\.env"
+echo ""
+echo "Change this:"
+echo "  DB_PASSWORD="
+echo ""
+echo "To this (example):"
+echo "  DB_PASSWORD=your_mysql_password"
+echo ""
+
+echo "📋 Step 3: Run setup"
+echo "================================"
+echo "node setup-db.js"
+echo ""
+echo "If you see ❌ Access denied:"
+echo "  → Check your password"
+echo "  → Make sure MySQL is running"
+echo ""

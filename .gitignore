@@ -1,0 +1,53 @@
+# Backend
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/npm-debug.log*
+backend/dist/
+
+# Mobile App
+mobile_app/build/
+mobile_app/.dart_tool/
+mobile_app/pubspec.lock
+mobile_app/.env
+
+# Admin Dashboard
+admin_dashboard/node_modules/
+admin_dashboard/build/
+admin_dashboard/.env
+admin_dashboard/npm-debug.log*
+
+# Database
+database/backup/
+*.sql~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.log*
+
+# OS
+Thumbs.db
+.DS_Store
+.env.local
+
+# Dependencies
+package-lock.json
+yarn.lock
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+.env.*.local
